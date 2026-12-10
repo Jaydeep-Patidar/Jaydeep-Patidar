@@ -88,3 +88,8 @@ A Django web application for a makeup and mehndi service business.
 
 ⭐ Open to opportunities in Python, Django, and backend development.
 
+
+## 📈 Contributions
+
+![GitHub Contribution Graph](https://ghchart.rshah.org/Jaydeep-Patidar)
+
