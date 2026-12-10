@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-banner.webp" width="100%" alt="Jaydeep Patidar - Python Django Backend Developer">
+  <img src="github-banner.webp.png" width="100%" alt="Jaydeep Patidar - Python Django Backend Developer">
 </p>
 
 ---
