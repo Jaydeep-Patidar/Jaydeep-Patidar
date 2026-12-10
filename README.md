@@ -79,17 +79,7 @@ A Django web application for a makeup and mehndi service business.
 
 ------------------------------------------------------------------------
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Jaydeep-Patidar&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Jaydeep-Patidar&layout=compact&theme=tokyonight)
-------------------------------------------------------------------------
-
 ⭐ Open to opportunities in Python, Django, and backend development.
 
 
-## 📈 Contributions
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/Jaydeep-Patidar)
 
