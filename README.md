@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="github-banner.webp" width="100%" alt="Jaydeep Patidar - Python Django Backend Developer">
+</p>
+
+---
+
+
+
 # Hi, I'm Jaydeep Patidar 👋
 
 ### Python Backend Developer \| Django \| Django REST Framework \| REST APIs
