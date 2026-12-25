@@ -72,6 +72,7 @@ A backend-focused inventory system built with Django REST Framework.
 -   PostgreSQL support
 
 **Tech:** Python, Django, Django REST Framework, PostgreSQL, SQLite
+- 🌐 **Live Demo:** [Visit Website](https://inventorymanagementsystem-yo8a.onrender.com/api/)
 
 ### Makeup & Mehndi Service Website
 
