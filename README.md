@@ -84,6 +84,7 @@ A Django web application for a makeup and mehndi service business.
 -   Media handling and booking confirmation emails
 
 **Tech:** Python, Django, HTML, CSS, JavaScript, Bootstrap, SQLite
+- 🌐 **Live Demo:** [Visit Website](https://makeup-mehendi-art.onrender.com/)
 
 ------------------------------------------------------------------------
 
